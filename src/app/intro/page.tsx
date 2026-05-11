@@ -1,0 +1,21 @@
+import heroBackImage from "@/shared/assets/mainPhoto.png";
+import Hero from "@/shared/ui/hero";
+import IntroHero from "@/widgets/intor-page/IntroHero";
+
+export default function IntroPage() {
+  return (
+    <div className="">
+      <IntroHero
+        bgImage={heroBackImage}
+        regularText="Protect your rental property with "
+        italicText="smart, fast, and reliable insurance coverage."
+        regularWidth={"w-[380px] lg:w-[318px] xl:w-[408px] 2xl:w-[500px]"}
+        italicWidth={"w-full"}
+        regularColor="text-foreground"
+        italicColor="text-primary"
+        isBrHave={false}
+        subTitle="Easily compare coverage options and pricing designed for your rental property."
+      />
+    </div>
+  );
+}
